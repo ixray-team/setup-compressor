@@ -37,9 +37,9 @@
     "compressing": "^2.1.6"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.45.0",
-    "eslint": "^10.16.0",
-    "prettier": "^3.10.2",
+    "@vercel/ncc": "^0.45.1",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
     "prettier-plugin-brace-style": "^0.10.4"
   }
 }
